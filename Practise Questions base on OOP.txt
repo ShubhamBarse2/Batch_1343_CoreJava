@@ -1,0 +1,116 @@
+Practise Questions base on OOP : 
+
+Q6. Vehicle Rental System – Inheritance
+
+Create a parent class Vehicle:
+- Vehicle number
+- Brand
+- Rental price per day
+Create two child classes:
+- Car
+- Bike
+Override a method calculateRent(int days).
+
+Conditions:
+- If rental days are more than 7, give a 10% discount.
+- If rental days are more than 15, give a 20% discount.
+- If rental days are less than or equal to zero, display an invalid rental message.
+Q7. Online Shopping – Method Overloading
+
+Create a class Shopping with overloaded methods:
+calculatePrice(int price)
+
+calculatePrice(int price, int quantity)
+
+calculatePrice(int price, int quantity, int discount)
+
+
+Apply these conditions:
+- If total price is above ₹5000, give a 10% discount.
+- If total price is above ₹10000, give a 20% discount.
+- Use switch to display payment options:
+  1. UPI
+  2. Credit Card
+  3. Cash on Delivery
+Q8. ATM Simulation – Encapsulation
+
+Create an ATM class with private variables:
+- PIN
+- Balance
+Implement:
+- checkPin()
+- checkBalance()
+- withdrawMoney()
+- depositMoney()
+Requirements:
+- Allow maximum 3 incorrect PIN attempts.
+- Use a loop to display the ATM menu.
+- Use switch for menu selection.
+- Stop the program when the user selects Exit.
+- Do not allow withdrawal if the balance is insufficient.
+Q9. Employee Management – Method Overriding
+
+Create a parent class Employee with:
+- Employee name
+- Basic salary
+- calculateSalary() method.
+Create child classes:
+- Manager
+- Developer
+- Tester
+Override calculateSalary() in every child class.
+
+Give different bonuses:
+- Manager: 30% of basic salary
+- Developer: 20% of basic salary
+- Tester: 10% of basic salary
+Create objects and display the final salaries.
+
+Q10. Library Management System
+
+Create a Book class with:
+- Book ID
+- Book name
+- Author name
+- Availability status
+Create methods:
+- issueBook()
+- returnBook()
+- displayBookDetails()
+Conditions:
+- A book can only be issued if available.
+- A book cannot be issued twice.
+- A returned book becomes available again.
+- Use a loop to perform multiple operations.
+
+Level 3 – Advanced (Questions 11–15)
+Q11. Payment Processing – Abstraction
+
+Create an abstract class Payment with an abstract method:
+abstract void makePayment(double amount);
+
+
+Create three child classes:
+- UPIPayment
+- CardPayment
+- NetBankingPayment
+Implement the payment method differently in each class.
+
+Conditions:
+- Amount must be greater than zero.
+- If amount exceeds ₹50,000, display a transaction limit warning.
+- Use switch to select the payment method.
+Q12. Hospital Management System – Inheritance + Polymorphism
+
+Create a parent class Person with:
+- Name
+- Age
+Create child classes:
+- Doctor
+- Patient
+Requirements:
+- Doctor should have specialization.
+- Patient should have disease name.
+- Override a method displayDetails().
+- Use a loop to display details of multiple people.
+- If patient age is above 60, display a senior citizen message.
